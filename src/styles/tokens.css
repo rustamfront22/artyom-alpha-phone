@@ -1,0 +1,50 @@
+/* Цвета, шрифт и отступы сайта. Меняются здесь и сразу везде. */
+@theme static {
+  --font-sans: 'Onest', system-ui, sans-serif;
+
+  --color-paper: #ffffff;
+  --color-soft: #f4f4f2;
+  --color-line: #dcdcd8;
+  --color-ink: #161616;
+  --color-mute: #5f5f63;
+  --color-night: #000000;
+  --color-night-mute: #b8b8b8;
+
+  /* жёлтый с вывески */
+  --color-sun: #ffd02b;
+  --color-sun-deep: #f5c100;
+
+  /* палитра телефонов: у каждого в data/phones.js записано имя одного из этих цветов */
+  --color-aqua: #a4eeea;
+  --color-lilac: #c9c8ff;
+  --color-mint: #b4e5c6;
+  --color-sky: #b3dafc;
+  --color-peach: #ffd3b2;
+  --color-coral: #ffb09c;
+  --color-lime: #dcef7c;
+  --color-orchid: #ecc6fb;
+  --color-honey: #ffe08c;
+  --color-pearl: #dfe5ee;
+
+  /* фон под новыми iPhone */
+  --color-wine: #4a1521;
+  --color-graphite: #1c1c1e;
+  --color-silver: #dcdee1;
+
+  --text-hero: clamp(2.4rem, 1.35rem + 4.9vw, 6.75rem);
+  --text-hero--line-height: 0.98;
+  --text-stage: clamp(2.5rem, 1.1rem + 5.6vw, 6.5rem);
+  --text-stage--line-height: 0.98;
+  --text-section: clamp(2.25rem, 1.3rem + 3.9vw, 5rem);
+  --text-section--line-height: 1.02;
+  --text-lead: clamp(1.125rem, 1.02rem + 0.45vw, 1.4375rem);
+  --text-lead--line-height: 1.42;
+
+  --spacing-gutter: clamp(1.25rem, 5vw, 5rem);
+  --spacing-section: clamp(5rem, 3rem + 7vw, 9.5rem);
+  --spacing-contact-bar: 4.5rem;
+}
+
+/* Сцена 2 закрепляется, только если анимации разрешены и экран не слишком низкий.
+   То же условие для GSAP лежит в motion/gsap.js. */
+@custom-variant pinned (@media (prefers-reduced-motion: no-preference) and (min-height: 480px));

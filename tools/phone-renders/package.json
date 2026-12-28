@@ -1,0 +1,13 @@
+{
+  "name": "phone-renders",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^26.3.0",
+    "simple-icons": "^16.42.0",
+    "three": "^0.188.0"
+  }
+}

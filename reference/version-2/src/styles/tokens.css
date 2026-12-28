@@ -1,0 +1,36 @@
+/* Цвета, шрифт и отступы сайта. Меняются здесь и сразу везде. */
+@theme static {
+  --font-sans: 'Onest', system-ui, sans-serif;
+
+  --color-paper: #ffffff;
+  --color-soft: #f4f4f2;
+  --color-line: #dcdcd8;
+  --color-ink: #161616;
+  --color-mute: #5f5f63;
+  --color-night: #000000;
+  --color-night-mute: #b8b8b8;
+
+  /* жёлтый с вывески и цвета главной сцены в тон корпусов */
+  --color-sun: #ffd02b;
+  --color-sun-deep: #f5c100;
+  --color-aqua: #b5f0ee;
+  --color-lilac: #cdd4ff;
+  --color-mint: #bfe0cb;
+
+  --text-hero: clamp(2.625rem, 0.9rem + 7.2vw, 7.25rem);
+  --text-hero--line-height: 0.98;
+  --text-stage: clamp(2.5rem, 1.1rem + 5.6vw, 6.5rem);
+  --text-stage--line-height: 0.98;
+  --text-section: clamp(2.25rem, 1.3rem + 3.9vw, 5rem);
+  --text-section--line-height: 1.02;
+  --text-lead: clamp(1.125rem, 1.02rem + 0.45vw, 1.4375rem);
+  --text-lead--line-height: 1.42;
+
+  --spacing-gutter: clamp(1.25rem, 5vw, 5rem);
+  --spacing-section: clamp(5rem, 3rem + 7vw, 9.5rem);
+  --spacing-contact-bar: 4.5rem;
+}
+
+/* Сцена 2 закрепляется, только если анимации разрешены и экран не слишком низкий.
+   То же условие для GSAP лежит в motion/gsap.js. */
+@custom-variant pinned (@media (prefers-reduced-motion: no-preference) and (min-height: 480px));

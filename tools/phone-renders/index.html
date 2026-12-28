@@ -1,0 +1,7 @@
+<!doctype html><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import { catalog } from './phones.js'; import { shoot } from './studio.js'
+await Promise.all([new FontFace('Onest','url(/font.woff2)',{weight:'100 900'}).load().then(f=>document.fonts.add(f))])
+const names=['apple','samsung','motorola'];const svg=Object.fromEntries(await Promise.all(names.map(async n=>[n,await (await fetch(`/node_modules/simple-icons/icons/${n}.svg`)).text()])))
+window.make=(id,o)=>{const p=catalog[id](svg);return shoot(p.G,p.w,p.h,{exposure:p.exposure??1,quality:p.quality??.9,...o})}; window.ids=Object.keys(catalog); window.ready=true
+</script>
